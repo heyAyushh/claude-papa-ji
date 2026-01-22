@@ -1,0 +1,23 @@
+{
+  "name": "prompt-audio-notifier",
+  "version": "1.0.0",
+  "description": "Claude Code plugin to play audio when prompts start processing",
+  "main": "hooks/play-sound.js",
+  "scripts": {
+    "test": "node hooks/play-sound.js"
+  },
+  "keywords": [
+    "claude-code",
+    "claude-plugin",
+    "audio",
+    "notification"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "sound-play": "^1.1.0"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}

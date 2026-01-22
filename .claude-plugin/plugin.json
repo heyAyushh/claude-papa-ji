@@ -1,0 +1,20 @@
+{
+  "name": "prompt-audio-notifier",
+  "version": "1.0.0",
+  "description": "Plays an audio notification when AI prompts start processing",
+  "author": {
+    "name": "Your Name",
+    "email": "your.email@example.com"
+  },
+  "homepage": "https://github.com/yourusername/prompt-audio-notifier",
+  "license": "MIT",
+  "keywords": ["audio", "notification", "hooks", "productivity"],
+  "hooks": "hooks/hooks.json",
+  "settings": {
+    "enabled": true,
+    "volume": 0.5,
+    "shuffle": true,
+    "delayBetweenTracks": 0,
+    "debug": true
+  }
+}
